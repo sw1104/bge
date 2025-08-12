@@ -4,4 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pandas>=2.3.1",
+    "pandas-stubs==2.3.0.250703",
+    "scikit-learn>=1.7.1",
+    "sentence-transformers>=5.1.0",
+    "tqdm>=4.67.1",
+]
